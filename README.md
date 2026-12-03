@@ -15,6 +15,7 @@ A robust, scalable RESTful Web API for managing product inventory, built with **
 - **API Documentation:** Swagger / OpenAPI
 
 ---
+<img width="1280" height="714" alt="image" src="https://github.com/user-attachments/assets/6a757362-9715-4b74-aa56-4eabcc24caa9" />
 
 ## 📂 Project Structure
 
